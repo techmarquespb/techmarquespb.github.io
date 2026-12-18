@@ -1,0 +1,1 @@
+[{"relation": ["delegate_permission/common.handle_all_urls"], "target": {"namespace": "android_app", "package_name": "com.techmarques.reparocelular", "sha256_cert_fingerprints": ["18:EA:4B:D3:AA:44:DA:B3:68:6D:C1:30:40:03:13:13:8A:B3:28:7C:7A:A1:0F:1A:06:AD:E4:A2:E5:13:09:7A"]}}]
